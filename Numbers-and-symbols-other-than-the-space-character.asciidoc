@@ -1,0 +1,9 @@
+I figured that it would be easiest to just remove spaces and symbols, but as of right now only removing the spaces has been implemented.
+
+Having some way to encode numbers would be useful though, unless we either delete the information and require numbers to be typed in text, or leave them and end up with messages like:
+
+ asdjkhasj600asdjk1j
+
+Which might give away information.
+
+Maybe some way that the program can take a number like 600 and replace it with 'sixzerozero' would be beneficial.
