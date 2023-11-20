@@ -1,1 +1,0 @@
-fgets is giving trouble when incorporating it into the program.
