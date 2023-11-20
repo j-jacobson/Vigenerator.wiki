@@ -1,1 +1,1 @@
-Welcome to the autokeyer wiki!
+Welcome to the vigenerator wiki!
